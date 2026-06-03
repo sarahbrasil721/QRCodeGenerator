@@ -1,0 +1,102 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0f0f11;
+}
+
+/*container*/
+.container{
+    background: #fff;
+    height: 260px;
+    width: 400px;
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.2s;
+}
+
+.container.active{
+    height: 500px;
+}
+
+h1 {
+    color: #08042b;
+}
+
+/* header */
+#qr-header {
+    text-align: center;
+}
+
+#qr-header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+#qr-header p {
+    color: #444;
+    font-size: 0.9rem;
+}
+
+/* form */
+
+#qr-form {
+    margin: 20px 15px;
+}
+
+#qr-form input,
+#qr-form button {
+    width: 100%;
+    padding: 10px;
+
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #eaf0eb;
+    font-size: 1rem;
+}
+
+#qr-form input {
+    padding: 10px 15px;
+}
+
+#qr-form button {
+    background: #1b1b25;
+    color: #e9e6e6;
+    margin-top: 10px;    
+    cursor: pointer;
+    opacity: 0.8;
+    transition: 0.4s;
+}
+
+#qr-form button:hover {
+    opacity: 1;
+}
+
+/* QR code */
+
+#qr-code{
+    display: flex;
+    opacity: 0;
+    border: 1px solid #ccc;
+    padding: 30px 0;
+    margin: 20px 15px;
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+    transition: 0.5s;
+} 
+
+
+.container.active #qr-code{
+    opacity: 1;
+}
+

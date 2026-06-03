@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/scripts.js" defer></script>
+  </head>
+  <body>
+    <div class="container active">
+      <header id="qr-header">
+        <h1>QR Code Generator</h1>
+        <p>Enter a URL or text to create a QR Code.</p>
+      </header>
+      <div id="qr-form">
+        <input type="text" placeholder="Type an URL or text right here..." />
+        <button>Generate QR Code</button>
+      </div>
+      <div id="qr-code">
+        <img src="img/QRCode.png" alt="QR Code" />
+      </div>
+    </div>
+  </body>
+</html>
